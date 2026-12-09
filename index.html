@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You — A Little Birthday Show</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Caveat:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Connected stylesheet: style.css must be in the same folder as this file -->
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="grain"></div>
+
+<!-- CURTAIN -->
+<div id="curtain-wrap">
+
+  <div class="panel left">
+    <div class="valance"></div>
+  </div>
+
+  <div class="panel right">
+    <div class="valance"></div>
+  </div>
+
+  <div class="stage-content">
+
+    <div class="marquee-label">A Private Screening, Just For You</div>
+
+    <h1 class="now-showing">Now Showing</h1>
+
+    <p class="starring">starring the one and only name ✦</p>
+
+    <div class="countdown">
+      <div class="count-box">
+        <span class="count-num" id="cd-days">3</span>
+        <span class="count-lbl">Days</span>
+      </div>
+      <div class="count-box">
+        <span class="count-num" id="cd-hours">11</span>
+        <span class="count-lbl">Hrs</span>
+      </div>
+      <div class="count-box">
+        <span class="count-num" id="cd-mins">34</span>
+        <span class="count-lbl">Min</span>
+      </div>
+      <div class="count-box">
+        <span class="count-num" id="cd-secs">00</span>
+        <span class="count-lbl">Sec</span>
+      </div>
+    </div>
+
+    <button class="enter-btn" id="openBtn">Open the Curtains</button>
+
+    <div class="ticket-note">Doors open at midnight, date</div>
+
+  </div>
+</div>
+
+<main>
+
+<!-- MEMORY BOARD -->
+<section id="board">
+
+  <div class="eyebrow">Reel One</div>
+  <h2 class="scene-title">A Wall of Us</h2>
+  <p class="scene-sub">every corner of this board has a memory pinned to it</p>
+
+  <div class="board-grid">
+
+    <figure class="polaroid">
+      <span class="pin"></span>
+      <div class="ph-photo" style="background-image:url('photo1.jpg')"></div>
+      <figcaption>Golden hours stroll</figcaption>
+    </figure>
+
+    <figure class="polaroid">
+      <span class="pin"></span>
+      <div class="ph-photo" style="background-image:url('photo2.jpg')"></div>
+      <figcaption>Under the trees</figcaption>
+    </figure>
+
+    <figure class="polaroid">
+      <span class="pin"></span>
+      <div class="ph-photo" style="background-image:url('photo3.jpg')"></div>
+      <figcaption>window side moments</figcaption>
+    </figure>
+
+    <figure class="polaroid">
+      <span class="pin"></span>
+      <div class="ph-photo" style="background-image:url('photo4.jpg')"></div>
+      <figcaption>Traditional beauty captured</figcaption>
+    </figure>
+
+    <figure class="polaroid">
+      <span class="pin"></span>
+      <div class="ph-photo" style="background-image:url('photo5.jpg')"></div>
+      <figcaption>pretty flower moment</figcaption>
+    </figure>
+
+    <figure class="polaroid">
+      <span class="pin"></span>
+      <div class="ph-photo" style="background-image:url('photo6.jpg')"></div>
+      <figcaption>birthday girl glow</figcaption>
+    </figure>
+
+  </div>
+</section>
+
+<!-- SCRAPBOOK -->
+<section id="scrapbook">
+
+  <div class="eyebrow">Reel Two</div>
+  <h2 class="scene-title">From My Diary</h2>
+  <p class="scene-sub">a page I kept just about you</p>
+
+  <div class="book">
+
+    <div class="book-spine"></div>
+
+    <div class="page left">
+      <span class="sticker">🦋</span>
+
+      <p class="page-note">
+        You are the <strong>loudest laugh</strong> in every quiet room,
+        and somehow the calm in every loud one.
+        I don't say it enough, so let this page say it for me.
+      </p>
+
+      <div class="mini-photos">
+        <div class="ph-photo" style="background-image:url('diary1.jpg')"></div>
+        <div class="ph-photo" style="background-image:url('diary2.jpg')"></div>
+      </div>
+    </div>
+
+    <div class="page right">
+      <span class="sticker">✨</span>
+
+      <p class="page-note">
+        Here's to another year of terrible puns, spontaneous plans,
+        and you being exactly, unapologetically <strong>you</strong>.
+        Happy birthday, my favourite person.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- MESSAGES -->
+<section id="messages">
+
+  <div class="eyebrow">Reel Three</div>
+  <h2 class="scene-title">A Little Something</h2>
+  <p class="scene-sub">scroll slow, it's meant to be read that way</p>
+
+  <div class="thread">
+    <div class="bubble">Happpppyeee birthday, sis 🎂</div>
+    <div class="bubble">I know i don't always say it but you are genuinely one of the most special people in my life</div> 
+    <div class="bubble alt">I hope today brings you all the happiness, love and littlr moment that makes you smile</div>
+    <div class="bubble">No matters how much we fight, tease oe annoy each other, you will always have a spical space in my heart. 🥺</div>
+    <div class="bubble alt">After all, making you smile is one of the favourite little things.😘 </div>
+  </div>
+</section>
+
+<!-- FINALE -->
+<section id="finale">
+
+  <div class="eyebrow">Final Reel</div>
+  <h2 class="finale-title">Happy Birthday, Seldon💕</h2>
+  <p class="finale-sub">make a wish, I already know it comes true</p>
+
+  <div class="cake" id="cake">
+    <div class="candle"><div class="flame"></div></div>
+    <div class="layer top"></div>
+    <div class="layer"></div>
+  </div>
+
+  <p class="cake-hint">tap the candle to blow it out</p>
+
+  <div class="wish-wrap">
+    <button class="wish-btn" id="wishBtn">Reveal My Wish For You</button>
+
+    <p class="final-msg" id="finalMsg">
+      Whatever this year brings — may it bring you more reasons to laugh
+      the way you do, and people who love you the way you deserve.
+      I'm always one call away. Love you, always.
+    </p>
+  </div>
+
+</section>
+
+<footer>made with a lot of love, By NIKUヾ(≧▽≦*)o </footer>
+
+</main>
+
+<canvas id="confetti"></canvas>
+
+<script>
+
+/* =========================
+   CHANGE BIRTHDAY DATE HERE
+   Format: YYYY-MM-DDTHH:MM:SS
+   ========================= */
+const TARGET_DATE = new Date("2026-12-12T00:00:00");
+
+
+/* =========================
+   COUNTDOWN
+   ========================= */
+function updateCountdown(){
+  const now = new Date();
+  const diff = Math.max(0, TARGET_DATE - now);
+
+  const d = Math.floor(diff / 86400000);
+  const h = Math.floor((diff % 86400000) / 3600000);
+  const m = Math.floor((diff % 3600000) / 60000);
+  const s = Math.floor((diff % 60000) / 1000);
+
+  document.getElementById("cd-days").textContent  = String(d).padStart(2,"0");
+  document.getElementById("cd-hours").textContent = String(h).padStart(2,"0");
+  document.getElementById("cd-mins").textContent  = String(m).padStart(2,"0");
+  document.getElementById("cd-secs").textContent  = String(s).padStart(2,"0");
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+
+/* =========================
+   OPEN CURTAINS
+   ========================= */
+document.body.style.overflow = "hidden";
+
+document.getElementById("openBtn").addEventListener("click", () => {
+  document.getElementById("curtain-wrap").classList.add("open");
+  document.body.style.overflow = "auto";
+
+  setTimeout(() => {
+    document.getElementById("board").scrollIntoView({ behavior: "smooth" });
+  }, 500);
+});
+
+
+/* =========================
+   MESSAGE ANIMATION
+   ========================= */
+const bubbles = document.querySelectorAll(".bubble");
+
+const io = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => entry.target.classList.add("show"), i * 80);
+      io.unobserve(entry.target);
+    }
+  });
+}, { threshold: .4 });
+
+bubbles.forEach(b => io.observe(b));
+
+
+/* =========================
+   CONFETTI
+   ========================= */
+const canvas = document.getElementById("confetti");
+const ctx = canvas.getContext("2d");
+
+function resize(){
+  canvas.width = innerWidth;
+  canvas.height = innerHeight;
+}
+
+resize();
+window.addEventListener("resize", resize);
+
+let particles = [];
+
+function burstConfetti(){
+  // FIX: only start a new animation loop if one isn't already running
+  const wasEmpty = particles.length === 0;
+
+  const colors = ["#e3b567", "#e98a9c", "#f6ecdb", "#7c1f30", "#f0d59b"];
+
+  for (let i = 0; i < 140; i++) {
+    particles.push({
+      x: innerWidth / 2,
+      y: innerHeight * .4,
+      vx: (Math.random() - .5) * 14,
+      vy: (Math.random() - 1.6) * 14,
+      size: 4 + Math.random() * 6,
+      color: colors[Math.floor(Math.random() * colors.length)],
+      rot: Math.random() * 360,
+      vr: (Math.random() - .5) * 12,
+      life: 0
+    });
+  }
+
+  if (wasEmpty) requestAnimationFrame(animateConfetti);
+}
+
+function animateConfetti(){
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  particles.forEach(p => {
+    p.vy += .25;
+    p.x += p.vx;
+    p.y += p.vy;
+    p.rot += p.vr;
+    p.life++;
+
+    ctx.save();
+    ctx.translate(p.x, p.y);
+    ctx.rotate(p.rot * Math.PI / 180);
+    ctx.fillStyle = p.color;
+    ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * .6);
+    ctx.restore();
+  });
+
+  particles = particles.filter(p => p.life < 160 && p.y < innerHeight + 40);
+
+  if (particles.length) {
+    requestAnimationFrame(animateConfetti);
+  } else {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+  }
+}
+
+
+/* =========================
+   BLOW CAKE
+   ========================= */
+document.getElementById("cake").addEventListener("click", function(){
+  this.classList.add("blown");
+  burstConfetti();
+});
+
+
+/* =========================
+   REVEAL WISH
+   ========================= */
+document.getElementById("wishBtn").addEventListener("click", () => {
+  document.getElementById("finalMsg").classList.add("show");
+  burstConfetti();
+});
+
+</script>
+
+</body>
+</html>
